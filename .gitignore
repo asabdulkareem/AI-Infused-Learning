@@ -11,3 +11,7 @@
 /.venv-x64
 /S6/__pycache__
 /S6/section2/__pycache__
+/S5/deskbuddy/.env.example
+/S5/deskbuddy/.env
+/S5/scalergpt 2/.env.example
+/S5/scalergpt 2/.env

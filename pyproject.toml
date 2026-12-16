@@ -8,4 +8,6 @@ dependencies = [
     "langchain-openai>=1.7.4",
     "openai>=3.46.0",
     "python-dotenv>=1.2.4",
+    "sentence-transformers>=3.0.0",
+    "torch>=2.4.0",
 ]

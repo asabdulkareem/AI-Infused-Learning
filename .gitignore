@@ -8,3 +8,6 @@
 /.env
 /.idea
 /S1/.gradio
+/.venv-x64
+/S6/__pycache__
+/S6/section2/__pycache__

@@ -1,17 +1,9 @@
 # pip install openai gradio python-dotenv
 import gradio as gr
-
+from arena import battlefunc
 from common.helper import client, MODEL1, MODEL2
 
-def ask(client, model, prompt):
-    r = client.chat.completions.create(
-        model=model, messages=[{"role": "user", "content": prompt}])
-    return r.choices[0].message.content
 
-def battle(prompt):
-    a = ask(client, MODEL1, prompt)
-    b = ask(client, MODEL2, prompt)
-    return a, b
 
 def vote(label):
     return f"🗳️ Thanks! You voted: **{label}**"   # in real apps, save this to a file/DB
@@ -35,7 +27,7 @@ with gr.Blocks(title="LLM Arena") as demo:
 
     verdict = gr.Markdown()
 
-    go.click(battle, inputs=prompt, outputs=[out_a, out_b])
+    go.click(battlefunc, inputs=prompt, outputs=[out_a, out_b])
     up_a.click(lambda: vote("👍 Model A"), outputs=verdict)
     down_a.click(lambda: vote("👎 Model A"), outputs=verdict)
     up_b.click(lambda: vote("👍 Model B"), outputs=verdict)

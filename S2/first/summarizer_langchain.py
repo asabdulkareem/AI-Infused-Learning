@@ -8,7 +8,7 @@ prompt = ChatPromptTemplate.from_template(            # ①
     "Give a short, friendly summary of this website:\n\n{website}")
 
 model  = ChatOpenAI(
-        temperature=0,
+        temperature=0.3,
         model=MODEL,
         openai_api_key=OPENROUTER_API_KEY,
         base_url="https://openrouter.ai/api/v1",
